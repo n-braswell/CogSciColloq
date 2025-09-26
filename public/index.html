@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Tracker - Cognitive Science Colloquium</title>
+    <link rel="stylesheet" href="/public/styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+</head>
+<body>
+    <div class="app">
+        <div class="modern-header">
+            <div class="header-content">
+                <div class="header-brand">
+                    <h1 class="header-title">CogSci Colloquium</h1>
+                </div>
+                
+                <div class="control-grid">
+                    <div class="control-group">
+                        <label class="control-label">Section</label>
+                        <div class="toggle-group">
+                            <button id="monday-btn" class="toggle-btn active" aria-label="Monday section">
+                                <span class="btn-text">Monday</span>
+                            </button>
+                            <button id="friday-btn" class="toggle-btn" aria-label="Friday section">
+                                <span class="btn-text">Friday</span>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="control-group">
+                        <label class="control-label">Category</label>
+                        <div class="toggle-group">
+                            <button id="attendance-nav" class="toggle-btn active" data-category="attendance">
+                                <span class="btn-icon">📋</span>
+                                <span class="btn-text">Attendance</span>
+                            </button>
+                            <button id="discussion-nav" class="toggle-btn" data-category="discussion">
+                                <span class="btn-icon">💬</span>
+                                <span class="btn-text">Discussion</span>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="control-group">
+                        <button id="download-btn" class="download-btn" title="Save all sheets as CSV to grade archives folder">
+                            <span class="btn-icon">💾</span>
+                            <span class="btn-text">Save Archives</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="category-carousel">
+
+            <div class="carousel-container">
+                <div class="category-card active" id="attendance-card">
+                    <div class="category-header">
+                        <div class="header-row">
+                            <h2>Attendance</h2>
+                            <input type="text" id="attendance-filter" placeholder="Filter names..." class="filter-input">
+                        </div>
+                    </div>
+                    <div class="table-container">
+                        <table id="attendance-table" class="grade-table">
+                            <thead>
+                                <tr id="attendance-header">
+                                    <th class="name-header">Name</th>
+                                </tr>
+                            </thead>
+                            <tbody id="attendance-body">
+                            </tbody>
+                            <tfoot id="attendance-summary">
+                            </tfoot>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="category-card" id="discussion-card">
+                    <div class="category-header">
+                        <div class="header-row">
+                            <h2>Discussion</h2>
+                            <input type="text" id="discussion-filter" placeholder="Filter names..." class="filter-input">
+                        </div>
+                    </div>
+                    <div class="table-container">
+                        <table id="discussion-table" class="grade-table">
+                            <thead>
+                                <tr id="discussion-header">
+                                    <th class="name-header">Name</th>
+                                </tr>
+                            </thead>
+                            <tbody id="discussion-body">
+                            </tbody>
+                            <tfoot id="discussion-summary">
+                            </tfoot>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Save status indicator -->
+    <div id="save-status" class="save-status">
+        <span class="save-icon">💾</span>
+        <span class="save-text">Saved</span>
+    </div>
+
+    <script src="/public/app.js"></script>
+</body>
+</html>

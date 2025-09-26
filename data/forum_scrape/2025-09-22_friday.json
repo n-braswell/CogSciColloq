@@ -1,0 +1,117 @@
+{
+  "section": "friday",
+  "date": "2025-09-22",
+  "shortDateToken": "9/22",
+  "matched": [],
+  "ambiguous": [],
+  "unknown": [
+    "Isaac Davis",
+    "Rory Schoenberger",
+    "Amelie Liu",
+    "Catalina Ossmann",
+    "Lasse van den Berg",
+    "Sophia Hassen",
+    "Ro Malik",
+    "Ramya Reddy",
+    "Anna Calkins",
+    "Kristine Li",
+    "Claire Chang",
+    "Jack Vaughn",
+    "David Lee",
+    "Dawid Kopik",
+    "Devin Thomas",
+    "Lillian Derivaux",
+    "Mobis Bassir",
+    "Bolu Odumosu",
+    "Jacob Lebroda",
+    "Omar Abdellall",
+    "Catharine Lee",
+    "Wyatt Fishman",
+    "Maria Samantha Fajardo",
+    "Joshua Lozano-Carbajal",
+    "Nicholas Murphy",
+    "Kai Lai",
+    "Millie Liao",
+    "Kira Tang",
+    "Katie Clare",
+    "Priya Gangadharan",
+    "Kaiden Dossa",
+    "Karen Gao",
+    "Natalie Bassini",
+    "Arya Jue",
+    "Charlie Patton",
+    "Alejandra Mendez"
+  ],
+  "filesProcessed": [
+    {
+      "file": "Topic_ 9_22 (Isaac Davis).html",
+      "authorsFound": 21,
+      "authors": [
+        "Isaac Davis",
+        "Rory Schoenberger",
+        "Amelie Liu",
+        "Catalina Ossmann",
+        "Lasse van den Berg",
+        "Sophia Hassen",
+        "Ro Malik",
+        "Ramya Reddy",
+        "Anna Calkins",
+        "Kristine Li",
+        "Claire Chang",
+        "Jack Vaughn",
+        "David Lee",
+        "Dawid Kopik",
+        "Devin Thomas",
+        "Lillian Derivaux",
+        "Mobis Bassir",
+        "Bolu Odumosu",
+        "Jacob Lebroda",
+        "Omar Abdellall",
+        "Catharine Lee"
+      ]
+    },
+    {
+      "file": "Topic_ 9_22 (Isaac Davis)2.html",
+      "authorsFound": 16,
+      "authors": [
+        "Isaac Davis",
+        "Wyatt Fishman",
+        "Maria Samantha Fajardo",
+        "Joshua Lozano-Carbajal",
+        "Nicholas Murphy",
+        "Kai Lai",
+        "Millie Liao",
+        "Kira Tang",
+        "Katie Clare",
+        "Priya Gangadharan",
+        "Kaiden Dossa",
+        "Karen Gao",
+        "Natalie Bassini",
+        "Arya Jue",
+        "Charlie Patton",
+        "Alejandra Mendez"
+      ]
+    },
+    {
+      "file": "post_message_forwarding.html",
+      "authorsFound": 0,
+      "authors": []
+    },
+    {
+      "file": "saved_resource.html",
+      "authorsFound": 0,
+      "authors": []
+    },
+    {
+      "file": "post_message_forwarding.html",
+      "authorsFound": 0,
+      "authors": []
+    },
+    {
+      "file": "saved_resource.html",
+      "authorsFound": 0,
+      "authors": []
+    }
+  ],
+  "totalAuthors": 37
+}

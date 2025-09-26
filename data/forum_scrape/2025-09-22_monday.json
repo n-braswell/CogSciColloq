@@ -1,0 +1,258 @@
+{
+  "section": "monday",
+  "date": "2025-09-22",
+  "shortDateToken": "9/22",
+  "matched": [
+    {
+      "type": "matched",
+      "name": "Rory Schoenberger",
+      "authorRaw": "Rory Schoenberger"
+    },
+    {
+      "type": "matched",
+      "name": "Amelie Liu",
+      "authorRaw": "Amelie Liu"
+    },
+    {
+      "type": "matched",
+      "name": "Catalina Ossmann",
+      "authorRaw": "Catalina Ossmann"
+    },
+    {
+      "type": "matched",
+      "name": "Lasse van den Berg",
+      "authorRaw": "Lasse van den Berg"
+    },
+    {
+      "type": "matched",
+      "name": "Sophia Hassen",
+      "authorRaw": "Sophia Hassen"
+    },
+    {
+      "type": "matched",
+      "name": "Ro Malik",
+      "authorRaw": "Ro Malik"
+    },
+    {
+      "type": "matched",
+      "name": "Ramya Reddy",
+      "authorRaw": "Ramya Reddy"
+    },
+    {
+      "type": "matched",
+      "name": "Anna Calkins",
+      "authorRaw": "Anna Calkins"
+    },
+    {
+      "type": "matched",
+      "name": "Kristine Li",
+      "authorRaw": "Kristine Li"
+    },
+    {
+      "type": "matched",
+      "name": "Claire Chang",
+      "authorRaw": "Claire Chang"
+    },
+    {
+      "type": "matched",
+      "name": "Jack Vaughn",
+      "authorRaw": "Jack Vaughn"
+    },
+    {
+      "type": "matched",
+      "name": "David Lee",
+      "authorRaw": "David Lee"
+    },
+    {
+      "type": "matched",
+      "name": "Dawid Kopik",
+      "authorRaw": "Dawid Kopik"
+    },
+    {
+      "type": "matched",
+      "name": "Devin Thomas",
+      "authorRaw": "Devin Thomas"
+    },
+    {
+      "type": "matched",
+      "name": "Lillian Derivaux",
+      "authorRaw": "Lillian Derivaux"
+    },
+    {
+      "type": "matched",
+      "name": "Mobis Bassir",
+      "authorRaw": "Mobis Bassir"
+    },
+    {
+      "type": "matched",
+      "name": "Bolu Odumosu",
+      "authorRaw": "Bolu Odumosu"
+    },
+    {
+      "type": "matched",
+      "name": "Jacob Lebroda",
+      "authorRaw": "Jacob Lebroda"
+    },
+    {
+      "type": "matched",
+      "name": "Omar Abdellall",
+      "authorRaw": "Omar Abdellall"
+    },
+    {
+      "type": "matched",
+      "name": "Catharine Lee",
+      "authorRaw": "Catharine Lee"
+    },
+    {
+      "type": "matched",
+      "name": "Wyatt Fishman",
+      "authorRaw": "Wyatt Fishman"
+    },
+    {
+      "type": "matched",
+      "name": "Maria Samantha Fajardo",
+      "authorRaw": "Maria Samantha Fajardo"
+    },
+    {
+      "type": "matched",
+      "name": "Joshua Lozano-Carbajal",
+      "authorRaw": "Joshua Lozano-Carbajal"
+    },
+    {
+      "type": "matched",
+      "name": "Nicholas Murphy",
+      "authorRaw": "Nicholas Murphy"
+    },
+    {
+      "type": "matched",
+      "name": "Kai Lai",
+      "authorRaw": "Kai Lai"
+    },
+    {
+      "type": "matched",
+      "name": "Millie Liao",
+      "authorRaw": "Millie Liao"
+    },
+    {
+      "type": "matched",
+      "name": "Kira Tang",
+      "authorRaw": "Kira Tang"
+    },
+    {
+      "type": "matched",
+      "name": "Katie Clare",
+      "authorRaw": "Katie Clare"
+    },
+    {
+      "type": "matched",
+      "name": "Priya Gangadharan",
+      "authorRaw": "Priya Gangadharan"
+    },
+    {
+      "type": "matched",
+      "name": "Kaiden Dossa",
+      "authorRaw": "Kaiden Dossa"
+    },
+    {
+      "type": "matched",
+      "name": "Karen Gao",
+      "authorRaw": "Karen Gao"
+    },
+    {
+      "type": "matched",
+      "name": "Natalie Bassini",
+      "authorRaw": "Natalie Bassini"
+    },
+    {
+      "type": "matched",
+      "name": "Arya Jue",
+      "authorRaw": "Arya Jue"
+    },
+    {
+      "type": "matched",
+      "name": "Charlie Patton",
+      "authorRaw": "Charlie Patton"
+    },
+    {
+      "type": "matched",
+      "name": "Alejandra Mendez",
+      "authorRaw": "Alejandra Mendez"
+    }
+  ],
+  "ambiguous": [],
+  "unknown": [
+    "Isaac Davis"
+  ],
+  "filesProcessed": [
+    {
+      "file": "Topic_ 9_22 (Isaac Davis).html",
+      "authorsFound": 21,
+      "authors": [
+        "Isaac Davis",
+        "Rory Schoenberger",
+        "Amelie Liu",
+        "Catalina Ossmann",
+        "Lasse van den Berg",
+        "Sophia Hassen",
+        "Ro Malik",
+        "Ramya Reddy",
+        "Anna Calkins",
+        "Kristine Li",
+        "Claire Chang",
+        "Jack Vaughn",
+        "David Lee",
+        "Dawid Kopik",
+        "Devin Thomas",
+        "Lillian Derivaux",
+        "Mobis Bassir",
+        "Bolu Odumosu",
+        "Jacob Lebroda",
+        "Omar Abdellall",
+        "Catharine Lee"
+      ]
+    },
+    {
+      "file": "Topic_ 9_22 (Isaac Davis)2.html",
+      "authorsFound": 16,
+      "authors": [
+        "Isaac Davis",
+        "Wyatt Fishman",
+        "Maria Samantha Fajardo",
+        "Joshua Lozano-Carbajal",
+        "Nicholas Murphy",
+        "Kai Lai",
+        "Millie Liao",
+        "Kira Tang",
+        "Katie Clare",
+        "Priya Gangadharan",
+        "Kaiden Dossa",
+        "Karen Gao",
+        "Natalie Bassini",
+        "Arya Jue",
+        "Charlie Patton",
+        "Alejandra Mendez"
+      ]
+    },
+    {
+      "file": "post_message_forwarding.html",
+      "authorsFound": 0,
+      "authors": []
+    },
+    {
+      "file": "saved_resource.html",
+      "authorsFound": 0,
+      "authors": []
+    },
+    {
+      "file": "post_message_forwarding.html",
+      "authorsFound": 0,
+      "authors": []
+    },
+    {
+      "file": "saved_resource.html",
+      "authorsFound": 0,
+      "authors": []
+    }
+  ],
+  "totalAuthors": 37
+}

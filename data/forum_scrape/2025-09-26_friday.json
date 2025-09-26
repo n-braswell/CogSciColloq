@@ -1,0 +1,240 @@
+{
+  "section": "friday",
+  "date": "2025-09-26",
+  "shortDateToken": "9/26",
+  "matched": [
+    {
+      "type": "matched",
+      "name": "Sanaa Carrimjee",
+      "authorRaw": "Sanaa Carrimjee"
+    },
+    {
+      "type": "matched",
+      "name": "Sophia Eno",
+      "authorRaw": "Sophia Eno"
+    },
+    {
+      "type": "matched",
+      "name": "Kate Choi",
+      "authorRaw": "Kate Choi"
+    },
+    {
+      "type": "matched",
+      "name": "Ian Tinney",
+      "authorRaw": "Ian Tinney"
+    },
+    {
+      "type": "matched",
+      "name": "Aryan Agarwal",
+      "authorRaw": "Aryan Agarwal"
+    },
+    {
+      "type": "matched",
+      "name": "Marame Diop",
+      "authorRaw": "Marame Diop"
+    },
+    {
+      "type": "matched",
+      "name": "Krishna Chinnasamy",
+      "authorRaw": "Krishna Chinnasamy"
+    },
+    {
+      "type": "matched",
+      "name": "Caroline Riggs",
+      "authorRaw": "Caroline Riggs"
+    },
+    {
+      "type": "matched",
+      "name": "Laura Reyes Umaña",
+      "authorRaw": "Laura Reyes Umaña"
+    },
+    {
+      "type": "matched",
+      "name": "Matt Harding",
+      "authorRaw": "Matt Harding"
+    },
+    {
+      "type": "matched",
+      "name": "Gloria Kunnapilly",
+      "authorRaw": "Gloria Kunnapilly"
+    },
+    {
+      "type": "matched",
+      "name": "Madison Kelly",
+      "authorRaw": "Madison Kelly"
+    },
+    {
+      "type": "matched",
+      "name": "Luna Markels",
+      "authorRaw": "Luna Markels"
+    },
+    {
+      "type": "matched",
+      "name": "Julieanna King",
+      "authorRaw": "Julieanna King"
+    },
+    {
+      "type": "matched",
+      "name": "Nicolas Gertler",
+      "authorRaw": "Nicolas Gertler"
+    },
+    {
+      "type": "matched",
+      "name": "Rena Kawasaki",
+      "authorRaw": "Rena Kawasaki"
+    },
+    {
+      "type": "matched",
+      "name": "Rose Chen",
+      "authorRaw": "Rose Chen"
+    },
+    {
+      "type": "matched",
+      "name": "Victoria Mnatsakanyan",
+      "authorRaw": "Victoria Mnatsakanyan"
+    },
+    {
+      "type": "matched",
+      "name": "Stribor Cizmek",
+      "authorRaw": "Stribor Cizmek"
+    },
+    {
+      "type": "matched",
+      "name": "Brenda Cherotich",
+      "authorRaw": "Brenda Cherotich"
+    },
+    {
+      "type": "matched",
+      "name": "Elora Sparnicht",
+      "authorRaw": "Elora Sparnicht"
+    },
+    {
+      "type": "matched",
+      "name": "Ruoyu Zhou",
+      "authorRaw": "Ruoyu Zhou"
+    },
+    {
+      "type": "matched",
+      "name": "Julia Blum",
+      "authorRaw": "Julia Blum"
+    },
+    {
+      "type": "matched",
+      "name": "Parisa Verma",
+      "authorRaw": "Parisa Verma"
+    },
+    {
+      "type": "matched",
+      "name": "Alistair Lam",
+      "authorRaw": "Alistair Lam"
+    },
+    {
+      "type": "matched",
+      "name": "Juliette Kosmont",
+      "authorRaw": "Juliette Kosmont"
+    },
+    {
+      "type": "matched",
+      "name": "Lucas Santos",
+      "authorRaw": "Lucas Santos"
+    },
+    {
+      "type": "matched",
+      "name": "Bebhinn Knudsen",
+      "authorRaw": "Bebhinn Knudsen"
+    },
+    {
+      "type": "matched",
+      "name": "Topher Allen",
+      "authorRaw": "Topher Allen"
+    },
+    {
+      "type": "matched",
+      "name": "Chu Anueyiagu",
+      "authorRaw": "Chu Anueyiagu"
+    },
+    {
+      "type": "matched",
+      "name": "Scott Moorcroft",
+      "authorRaw": "Scott Moorcroft"
+    },
+    {
+      "type": "matched",
+      "name": "Marcelo Green",
+      "authorRaw": "Marcelo Green"
+    }
+  ],
+  "ambiguous": [],
+  "unknown": [
+    "Isaac Davis"
+  ],
+  "filesProcessed": [
+    {
+      "file": "Topic_ 9_26 (Wendy Berry Mendes).html",
+      "authorsFound": 21,
+      "authors": [
+        "Isaac Davis",
+        "Sanaa Carrimjee",
+        "Sophia Eno",
+        "Kate Choi",
+        "Ian Tinney",
+        "Aryan Agarwal",
+        "Marame Diop",
+        "Krishna Chinnasamy",
+        "Caroline Riggs",
+        "Laura Reyes Umaña",
+        "Matt Harding",
+        "Gloria Kunnapilly",
+        "Madison Kelly",
+        "Luna Markels",
+        "Julieanna King",
+        "Nicolas Gertler",
+        "Rena Kawasaki",
+        "Rose Chen",
+        "Victoria Mnatsakanyan",
+        "Stribor Cizmek",
+        "Brenda Cherotich"
+      ]
+    },
+    {
+      "file": "Topic_ 9_26 (Wendy Berry Mendes)2.html",
+      "authorsFound": 13,
+      "authors": [
+        "Isaac Davis",
+        "Elora Sparnicht",
+        "Ruoyu Zhou",
+        "Julia Blum",
+        "Parisa Verma",
+        "Alistair Lam",
+        "Juliette Kosmont",
+        "Lucas Santos",
+        "Bebhinn Knudsen",
+        "Topher Allen",
+        "Chu Anueyiagu",
+        "Scott Moorcroft",
+        "Marcelo Green"
+      ]
+    },
+    {
+      "file": "post_message_forwarding.html",
+      "authorsFound": 0,
+      "authors": []
+    },
+    {
+      "file": "saved_resource.html",
+      "authorsFound": 0,
+      "authors": []
+    },
+    {
+      "file": "post_message_forwarding.html",
+      "authorsFound": 0,
+      "authors": []
+    },
+    {
+      "file": "saved_resource.html",
+      "authorsFound": 0,
+      "authors": []
+    }
+  ],
+  "totalAuthors": 34
+}

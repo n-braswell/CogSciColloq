@@ -1,0 +1,196 @@
+{
+  "section": "friday",
+  "date": "2025-09-12",
+  "shortDateToken": "9/12",
+  "matched": [
+    {
+      "type": "matched",
+      "name": "Marcelo Green",
+      "authorRaw": "Marcelo Green"
+    },
+    {
+      "type": "matched",
+      "name": "Marame Diop",
+      "authorRaw": "Marame Diop"
+    },
+    {
+      "type": "matched",
+      "name": "Sophia Eno",
+      "authorRaw": "Sophia Eno"
+    },
+    {
+      "type": "matched",
+      "name": "Rose Chen",
+      "authorRaw": "Rose Chen"
+    },
+    {
+      "type": "matched",
+      "name": "Kate Choi",
+      "authorRaw": "Kate Choi"
+    },
+    {
+      "type": "matched",
+      "name": "Caroline Riggs",
+      "authorRaw": "Caroline Riggs"
+    },
+    {
+      "type": "matched",
+      "name": "Krishna Chinnasamy",
+      "authorRaw": "Krishna Chinnasamy"
+    },
+    {
+      "type": "matched",
+      "name": "Laura Reyes Umaña",
+      "authorRaw": "Laura Reyes Umaña"
+    },
+    {
+      "type": "matched",
+      "name": "Gloria Kunnapilly",
+      "authorRaw": "Gloria Kunnapilly"
+    },
+    {
+      "type": "matched",
+      "name": "Matt Harding",
+      "authorRaw": "Matt Harding"
+    },
+    {
+      "type": "matched",
+      "name": "Sanaa Carrimjee",
+      "authorRaw": "Sanaa Carrimjee"
+    },
+    {
+      "type": "matched",
+      "name": "Victoria Mnatsakanyan",
+      "authorRaw": "Victoria Mnatsakanyan"
+    },
+    {
+      "type": "matched",
+      "name": "Brenda Cherotich",
+      "authorRaw": "Brenda Cherotich"
+    },
+    {
+      "type": "matched",
+      "name": "Nicolas Gertler",
+      "authorRaw": "Nicolas Gertler"
+    },
+    {
+      "type": "matched",
+      "name": "Julieanna King",
+      "authorRaw": "Julieanna King"
+    },
+    {
+      "type": "matched",
+      "name": "Parisa Verma",
+      "authorRaw": "Parisa Verma"
+    },
+    {
+      "type": "matched",
+      "name": "Elora Sparnicht",
+      "authorRaw": "Elora Sparnicht"
+    },
+    {
+      "type": "matched",
+      "name": "Alistair Lam",
+      "authorRaw": "Alistair Lam"
+    },
+    {
+      "type": "matched",
+      "name": "Madison Kelly",
+      "authorRaw": "Madison Kelly"
+    },
+    {
+      "type": "matched",
+      "name": "Rena Kawasaki",
+      "authorRaw": "Rena Kawasaki"
+    },
+    {
+      "type": "matched",
+      "name": "Juliette Kosmont",
+      "authorRaw": "Juliette Kosmont"
+    },
+    {
+      "type": "matched",
+      "name": "Chu Anueyiagu",
+      "authorRaw": "Chu Anueyiagu"
+    },
+    {
+      "type": "matched",
+      "name": "Ian Tinney",
+      "authorRaw": "Ian Tinney"
+    },
+    {
+      "type": "matched",
+      "name": "Ruoyu Zhou",
+      "authorRaw": "Ruoyu Zhou"
+    },
+    {
+      "type": "matched",
+      "name": "Topher Allen",
+      "authorRaw": "Topher Allen"
+    },
+    {
+      "type": "matched",
+      "name": "Aryan Agarwal",
+      "authorRaw": "Aryan Agarwal"
+    },
+    {
+      "type": "matched",
+      "name": "Julia Blum",
+      "authorRaw": "Julia Blum"
+    },
+    {
+      "type": "matched",
+      "name": "Luna Markels",
+      "authorRaw": "Luna Markels"
+    }
+  ],
+  "ambiguous": [],
+  "unknown": [
+    "Isaac Davis"
+  ],
+  "filesProcessed": [
+    {
+      "file": "Topic_ 9_12 (Corey Cusimano) discussion thread.html",
+      "authorsFound": 21,
+      "authors": [
+        "Isaac Davis",
+        "Marcelo Green",
+        "Marame Diop",
+        "Sophia Eno",
+        "Rose Chen",
+        "Kate Choi",
+        "Caroline Riggs",
+        "Krishna Chinnasamy",
+        "Laura Reyes Umaña",
+        "Gloria Kunnapilly",
+        "Matt Harding",
+        "Sanaa Carrimjee",
+        "Victoria Mnatsakanyan",
+        "Brenda Cherotich",
+        "Nicolas Gertler",
+        "Julieanna King",
+        "Parisa Verma",
+        "Elora Sparnicht",
+        "Alistair Lam",
+        "Madison Kelly",
+        "Rena Kawasaki"
+      ]
+    },
+    {
+      "file": "Topic_ 9_12 (Corey Cusimano) discussion thread2.html",
+      "authorsFound": 9,
+      "authors": [
+        "Isaac Davis",
+        "Juliette Kosmont",
+        "Chu Anueyiagu",
+        "Ian Tinney",
+        "Ruoyu Zhou",
+        "Topher Allen",
+        "Aryan Agarwal",
+        "Julia Blum",
+        "Luna Markels"
+      ]
+    }
+  ],
+  "totalAuthors": 30
+}

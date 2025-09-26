@@ -1,0 +1,240 @@
+{
+  "section": "friday",
+  "date": "2025-09-19",
+  "shortDateToken": "9/19",
+  "matched": [
+    {
+      "type": "matched",
+      "name": "Sophia Eno",
+      "authorRaw": "Sophia Eno"
+    },
+    {
+      "type": "matched",
+      "name": "Sanaa Carrimjee",
+      "authorRaw": "Sanaa Carrimjee"
+    },
+    {
+      "type": "matched",
+      "name": "Rose Chen",
+      "authorRaw": "Rose Chen"
+    },
+    {
+      "type": "matched",
+      "name": "Marame Diop",
+      "authorRaw": "Marame Diop"
+    },
+    {
+      "type": "matched",
+      "name": "Ian Tinney",
+      "authorRaw": "Ian Tinney"
+    },
+    {
+      "type": "matched",
+      "name": "Kate Choi",
+      "authorRaw": "Kate Choi"
+    },
+    {
+      "type": "matched",
+      "name": "Marcelo Green",
+      "authorRaw": "Marcelo Green"
+    },
+    {
+      "type": "matched",
+      "name": "Caroline Riggs",
+      "authorRaw": "Caroline Riggs"
+    },
+    {
+      "type": "matched",
+      "name": "Elora Sparnicht",
+      "authorRaw": "Elora Sparnicht"
+    },
+    {
+      "type": "matched",
+      "name": "Matt Harding",
+      "authorRaw": "Matt Harding"
+    },
+    {
+      "type": "matched",
+      "name": "Laura Reyes Umaña",
+      "authorRaw": "Laura Reyes Umaña"
+    },
+    {
+      "type": "matched",
+      "name": "Krishna Chinnasamy",
+      "authorRaw": "Krishna Chinnasamy"
+    },
+    {
+      "type": "matched",
+      "name": "Nicolas Gertler",
+      "authorRaw": "Nicolas Gertler"
+    },
+    {
+      "type": "matched",
+      "name": "Brenda Cherotich",
+      "authorRaw": "Brenda Cherotich"
+    },
+    {
+      "type": "matched",
+      "name": "Stribor Cizmek",
+      "authorRaw": "Stribor Cizmek"
+    },
+    {
+      "type": "matched",
+      "name": "Madison Kelly",
+      "authorRaw": "Madison Kelly"
+    },
+    {
+      "type": "matched",
+      "name": "Gloria Kunnapilly",
+      "authorRaw": "Gloria Kunnapilly"
+    },
+    {
+      "type": "matched",
+      "name": "Bebhinn Knudsen",
+      "authorRaw": "Bebhinn Knudsen"
+    },
+    {
+      "type": "matched",
+      "name": "Parisa Verma",
+      "authorRaw": "Parisa Verma"
+    },
+    {
+      "type": "matched",
+      "name": "Alistair Lam",
+      "authorRaw": "Alistair Lam"
+    },
+    {
+      "type": "matched",
+      "name": "Scott Moorcroft",
+      "authorRaw": "Scott Moorcroft"
+    },
+    {
+      "type": "matched",
+      "name": "Julieanna King",
+      "authorRaw": "Julieanna King"
+    },
+    {
+      "type": "matched",
+      "name": "Topher Allen",
+      "authorRaw": "Topher Allen"
+    },
+    {
+      "type": "matched",
+      "name": "Victoria Mnatsakanyan",
+      "authorRaw": "Victoria Mnatsakanyan"
+    },
+    {
+      "type": "matched",
+      "name": "Lucas Santos",
+      "authorRaw": "Lucas Santos"
+    },
+    {
+      "type": "matched",
+      "name": "Juliette Kosmont",
+      "authorRaw": "Juliette Kosmont"
+    },
+    {
+      "type": "matched",
+      "name": "Luna Markels",
+      "authorRaw": "Luna Markels"
+    },
+    {
+      "type": "matched",
+      "name": "Rena Kawasaki",
+      "authorRaw": "Rena Kawasaki"
+    },
+    {
+      "type": "matched",
+      "name": "Julia Blum",
+      "authorRaw": "Julia Blum"
+    },
+    {
+      "type": "matched",
+      "name": "Chu Anueyiagu",
+      "authorRaw": "Chu Anueyiagu"
+    },
+    {
+      "type": "matched",
+      "name": "Aryan Agarwal",
+      "authorRaw": "Aryan Agarwal"
+    },
+    {
+      "type": "matched",
+      "name": "Ruoyu Zhou",
+      "authorRaw": "Ruoyu Zhou"
+    }
+  ],
+  "ambiguous": [],
+  "unknown": [
+    "Isaac Davis"
+  ],
+  "filesProcessed": [
+    {
+      "file": "Topic_ 9_19 (Tom Tyler) discussion thread.html",
+      "authorsFound": 21,
+      "authors": [
+        "Isaac Davis",
+        "Sophia Eno",
+        "Sanaa Carrimjee",
+        "Rose Chen",
+        "Marame Diop",
+        "Ian Tinney",
+        "Kate Choi",
+        "Marcelo Green",
+        "Caroline Riggs",
+        "Elora Sparnicht",
+        "Matt Harding",
+        "Laura Reyes Umaña",
+        "Krishna Chinnasamy",
+        "Nicolas Gertler",
+        "Brenda Cherotich",
+        "Stribor Cizmek",
+        "Madison Kelly",
+        "Gloria Kunnapilly",
+        "Bebhinn Knudsen",
+        "Parisa Verma",
+        "Alistair Lam"
+      ]
+    },
+    {
+      "file": "Topic_ 9_19 (Tom Tyler) discussion thread2.html",
+      "authorsFound": 13,
+      "authors": [
+        "Isaac Davis",
+        "Scott Moorcroft",
+        "Julieanna King",
+        "Topher Allen",
+        "Victoria Mnatsakanyan",
+        "Lucas Santos",
+        "Juliette Kosmont",
+        "Luna Markels",
+        "Rena Kawasaki",
+        "Julia Blum",
+        "Chu Anueyiagu",
+        "Aryan Agarwal",
+        "Ruoyu Zhou"
+      ]
+    },
+    {
+      "file": "post_message_forwarding.html",
+      "authorsFound": 0,
+      "authors": []
+    },
+    {
+      "file": "saved_resource.html",
+      "authorsFound": 0,
+      "authors": []
+    },
+    {
+      "file": "post_message_forwarding.html",
+      "authorsFound": 0,
+      "authors": []
+    },
+    {
+      "file": "saved_resource.html",
+      "authorsFound": 0,
+      "authors": []
+    }
+  ],
+  "totalAuthors": 34
+}
